@@ -33,7 +33,7 @@ aliado ao desenvolvimento de ferramentas open-source para auditoria e automaçã
 <br>
 
 <img src="assets/h-tech.svg" alt="Tecnologias" width="900">
-<img src="assets/p-tech.svg" alt="HTML5, CSS3, JavaScript, Python, Go, Bash, AWS, Linux, Burp Suite, Nmap" width="900">
+<img src="assets/p-tech.svg" alt="HTML5, CSS3, JavaScript, Python, Bash, AWS, Linux, Burp Suite, Nmap" width="900">
 
 <br>
 
@@ -60,7 +60,7 @@ aliado ao desenvolvimento de ferramentas open-source para auditoria e automaçã
 <a href="https://pablocybersec.com.br"><img src="assets/b-site.svg" alt="Site" height="44"></a>
 <a href="https://wa.me/5516996228445"><img src="assets/b-wa.svg" alt="WhatsApp" height="44"></a>
 <a href="mailto:contato@pablocybersec.com.br"><img src="assets/b-mail.svg" alt="E-mail" height="44"></a>
-<a href="https://pablocybersectf.online/"><img src="assets/b-ctf.svg" alt="CTF Lab" height="44"></a>
+<a href="https://aulas.pablocybersec.com.br/"><img src="assets/b-ctf.svg" alt="SAAS OFICIAL" height="44"></a>
 
 <br><br>
 
