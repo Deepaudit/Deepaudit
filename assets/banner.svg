@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260">
+<title>Pablo Eliezer | PabloCyberSec</title>
+<defs><radialGradient id="r"><stop stop-color="#540510"/><stop offset="1" stop-color="#09090b"/></radialGradient></defs>
+<rect width="1000" height="260" rx="16" fill="#09090b"/>
+<circle cx="811" cy="130" r="230" fill="url(#r)"/>
+<g fill="none" stroke="#ff233e" stroke-width="1.6">
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(764 130) rotate(0) scale(1)" opacity="0.34"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(767 130) rotate(3) scale(0.979)" opacity="0.36"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(770 130) rotate(6) scale(0.958)" opacity="0.38"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(773 130) rotate(9) scale(0.937)" opacity="0.40"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(776 130) rotate(12) scale(0.916)" opacity="0.42"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(779 130) rotate(15) scale(0.895)" opacity="0.45"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(782 130) rotate(18) scale(0.874)" opacity="0.47"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(785 130) rotate(21) scale(0.853)" opacity="0.49"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(788 130) rotate(24) scale(0.832)" opacity="0.51"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(791 130) rotate(27) scale(0.8109999999999999)" opacity="0.53"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(794 130) rotate(30) scale(0.79)" opacity="0.55"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(797 130) rotate(33) scale(0.769)" opacity="0.57"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(800 130) rotate(36) scale(0.748)" opacity="0.59"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(803 130) rotate(39) scale(0.727)" opacity="0.61"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(806 130) rotate(42) scale(0.706)" opacity="0.63"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(809 130) rotate(45) scale(0.685)" opacity="0.66"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(812 130) rotate(48) scale(0.6639999999999999)" opacity="0.68"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(815 130) rotate(51) scale(0.643)" opacity="0.70"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(818 130) rotate(54) scale(0.622)" opacity="0.72"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(821 130) rotate(57) scale(0.601)" opacity="0.74"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(824 130) rotate(60) scale(0.58)" opacity="0.76"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(827 130) rotate(63) scale(0.5589999999999999)" opacity="0.78"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(830 130) rotate(66) scale(0.538)" opacity="0.80"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(833 130) rotate(69) scale(0.5169999999999999)" opacity="0.82"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(836 130) rotate(72) scale(0.496)" opacity="0.84"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(839 130) rotate(75) scale(0.475)" opacity="0.86"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(842 130) rotate(78) scale(0.45399999999999996)" opacity="0.89"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(845 130) rotate(81) scale(0.43299999999999994)" opacity="0.91"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(848 130) rotate(84) scale(0.4119999999999999)" opacity="0.93"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(851 130) rotate(87) scale(0.391)" opacity="0.95"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(854 130) rotate(90) scale(0.37)" opacity="0.97"/>
+<rect x="-99" y="-99" width="198" height="198" rx="28" transform="translate(857 130) rotate(93) scale(0.349)" opacity="0.99"/>
+</g>
+<path fill="#ff233e" d="M52 47h10l-9 20H43zm16 0h10l-9 20H59z"/>
+<g font-family="Arial, sans-serif" fill="white">
+<text x="92" y="64" font-size="18" letter-spacing="4" font-weight="bold">PABLOCYBERSEC</text>
+<text x="41" y="151" font-size="78" font-weight="bold" letter-spacing="-3">Pablo Eliezer<tspan fill="#ff233e">.</tspan></text>
+<text x="46" y="208" font-size="25">Pentester <tspan fill="#ff3850"> / </tspan> Red Team <tspan fill="#ff3850"> / </tspan> Ethical Hacking</text>
+</g></svg>
