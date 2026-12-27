@@ -9,33 +9,48 @@
   <a href="https://aulas.pablocybersec.com.br/"><strong>Aulas</strong></a>
 </p>
 
-Sou **Pablo Eliezer**, pentester e fundador da **PabloCyberSec**. Avalio a segurança de aplicações web, APIs, ambientes Active Directory e infraestrutura AWS.
+Sou **Pablo Eliezer**, pentester pleno e fundador da **PabloCyberSec**. Avalio a segurança de aplicações web, APIs, ambientes Active Directory e infraestrutura AWS.
 
 Também ensino cibersegurança e desenvolvo ferramentas de código aberto para auditoria e automação defensiva.
 
 ## 🔴 Projetos em destaque
 
-| Área | Repositórios |
-| :--- | :--- |
-| Redes e Linux | [LAN Sentinel Pro](https://github.com/Deepaudit/LAN-SENTINEL-PRO) · [linux-privesc](https://github.com/Deepaudit/linux-privesc) |
-| Laboratórios e ferramentas | [Memory Corruption Lab · Assembly x86](https://github.com/Deepaudit/-Memory-Corruption-Lab-Assembly-x86) · [PCS Ghost in Crack](https://github.com/Deepaudit/PCS-Ghost-in-Crack) |
-| PabloCyberSec | [pablocybersec](https://github.com/Deepaudit/pablocybersec) · [PabloCyberSec V5 Ultimate](https://github.com/Deepaudit/PABLOCYBERSEC_V5_ULTIMATE) |
+| Projeto | Aplicação |
+| --- | --- |
+| [LAN Sentinel Pro](https://github.com/Deepaudit/LAN-SENTINEL-PRO) | Ferramenta em Python para monitoramento de redes, investigação e resposta a incidentes com base em evidências. |
+| [linux-privesc](https://github.com/Deepaudit/linux-privesc) | Auditoria de permissões em Linux com verificações em modo de leitura e relatórios em SARIF, HTML e JSON para integração com CI/CD. |
+| [PabloCyberSec](https://github.com/Deepaudit/pablocybersec) | Portfólio em HTML, CSS e JavaScript publicado no GitHub Pages, com política de segurança de conteúdo (CSP) restritiva. |
+| [PCS Ghost in Crack](https://github.com/Deepaudit/PCS-Ghost-in-Crack) | Projeto em Go para organizar auditorias de senhas e acompanhar métricas. |
+| [Memory Corruption Lab](https://github.com/Deepaudit/-Memory-Corruption-Lab-Assembly-x86) | Laboratório de estudo de memória em Assembly x86. |
+| [PabloCyberSec V5 Ultimate](https://github.com/Deepaudit/PABLOCYBERSEC_V5_ULTIMATE) | Quinta versão do projeto PabloCyberSec. |
 
-## 🔴 Experiência técnica
+## 🔴 Áreas de atuação
 
-- **Segurança ofensiva** — Pentest, Red Team e Bug Bounty
-- **Ambientes e ferramentas** — Linux, Kali Linux, AWS, Active Directory, Burp Suite, Nmap e Metasploit
-- **Desenvolvimento e automação** — Python, Go, Bash, JavaScript, SQL, PHP, HTML5 e CSS3
-- **Fluxo de trabalho** — Git, GitHub e VS Code
-- **Auditoria** — Análise de vulnerabilidades e relatórios técnicos
+- **Segurança de aplicações** — Avaliação de aplicações web e APIs com referência no OWASP Top 10.
+- **Infraestrutura e nuvem** — Segurança de redes, Wi-Fi, Active Directory e ambientes AWS.
+- **Pentest e Red Team** — Testes autorizados, análise de vulnerabilidades e elaboração de relatórios técnicos.
+- **Pesquisa e ensino** — Segurança de modelos de linguagem (LLMs), Bug Bounty, desafios CTF e aulas de cibersegurança.
 
-### Certificações e formações
+## 🔴 Tecnologias e ferramentas
 
-EHPT · EHWP · EHAPI · EHPY · EHMEC · GHADD · GHFOR · GHMFAE · GHSE · PCCP (Pleno) · PCSP (Sênior)
+| Área | Tecnologias |
+| --- | --- |
+| Sistemas e nuvem | Linux, Kali Linux, AWS |
+| Segurança | Burp Suite, Nmap, Metasploit |
+| Programação e automação | Python, Go, Bash, PHP, SQL |
+| Desenvolvimento web | HTML5, CSS3, JavaScript |
+| Desenvolvimento e versionamento | VS Code, Git, GitHub |
 
-**Formação complementar** — GoHacking Academy (10 certificados), Solyd One (mais de 20 cursos), XPSEC Academy, Hackers Hive (Metasploit), Google Cybersecurity, Forense Digital BR, HackerX e Udemy.
+## 🔴 Certificações e formação
 
-**Planejamento** — DCPT em 2027.
+| Categoria | Qualificações |
+| --- | --- |
+| Certificações profissionais | PCCP (Pleno) e PCSP (Sênior) |
+| Outras credenciais | EHPT, EHWP, EHAPI, EHPY, EHMEC, GHADD, GHFOR, GHMFAE e GHSE |
+| Programas de formação | GoHacking Academy (10 certificados) e Solyd One (mais de 20 cursos) |
+| Cursos e plataformas | Google Cybersecurity, XPSEC Academy, Hackers Hive (Metasploit), Forense Digital BR, HackerX e Udemy |
+
+**Meta para 2027** — Obter a certificação DCPT.
 
 ## 🔴 Contato
 
