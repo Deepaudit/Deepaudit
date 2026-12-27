@@ -13,7 +13,7 @@ Sou **Pablo Eliezer**, pentester e fundador da **PabloCyberSec**. Avalio a segur
 
 Também ensino cibersegurança e desenvolvo ferramentas de código aberto para auditoria e automação defensiva.
 
-## Projetos em destaque
+## 🔴 Projetos em destaque
 
 | Área | Repositórios |
 | :--- | :--- |
@@ -21,17 +21,23 @@ Também ensino cibersegurança e desenvolvo ferramentas de código aberto para a
 | Laboratórios e ferramentas | [Memory Corruption Lab · Assembly x86](https://github.com/Deepaudit/-Memory-Corruption-Lab-Assembly-x86) · [PCS Ghost in Crack](https://github.com/Deepaudit/PCS-Ghost-in-Crack) |
 | PabloCyberSec | [pablocybersec](https://github.com/Deepaudit/pablocybersec) · [PabloCyberSec V5 Ultimate](https://github.com/Deepaudit/PABLOCYBERSEC_V5_ULTIMATE) |
 
-## Experiência técnica
+## 🔴 Experiência técnica
 
 - **Segurança ofensiva** — Pentest, Red Team e Bug Bounty
-- **Ambientes e ferramentas** — Linux, AWS, Active Directory, Burp Suite e Nmap
-- **Desenvolvimento e automação** — Python, Bash, JavaScript, HTML5 e CSS3
+- **Ambientes e ferramentas** — Linux, Kali Linux, AWS, Active Directory, Burp Suite, Nmap e Metasploit
+- **Desenvolvimento e automação** — Python, Go, Bash, JavaScript, SQL, PHP, HTML5 e CSS3
+- **Fluxo de trabalho** — Git, GitHub e VS Code
+- **Auditoria** — Análise de vulnerabilidades e relatórios técnicos
 
 ### Certificações e formações
 
-EHPT · EHWP · EHAPI · EHPY · EHMEC · GHADD · GHFOR · PCCP · PCSP · Solyd One
+EHPT · EHWP · EHAPI · EHPY · EHMEC · GHADD · GHFOR · GHMFAE · GHSE · PCCP (Pleno) · PCSP (Sênior)
 
-## Contato
+**Formação complementar** — GoHacking Academy (10 certificados), Solyd One (mais de 20 cursos), XPSEC Academy, Hackers Hive (Metasploit), Google Cybersecurity, Forense Digital BR, HackerX e Udemy.
+
+**Planejamento** — DCPT em 2027.
+
+## 🔴 Contato
 
 Para conversar sobre uma auditoria, treinamento ou parceria, entre em contato por [e-mail](mailto:contato@pablocybersec.com.br) ou [WhatsApp](https://wa.me/5516996228445).
 
